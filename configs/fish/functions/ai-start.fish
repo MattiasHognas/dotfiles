@@ -1,13 +1,13 @@
 function ai-start --description 'Start Strata and ComfyUI'
-    set -l strata_dir "$HOME/Applications/Strata"
+    set -l strata_dir "$HOME/Models/qwen4-unc-strata"
     set -l comfy_dir "$HOME/Applications/ComfyUI"
     set -l output_dir "$HOME/Pictures/ComfyUI"
-    set -l strata_url http://127.0.0.1:8080
+    set -l strata_url http://127.0.0.1:8082
     set -l comfy_url  http://127.0.0.1:8188
     
     if not curl -s --max-time 2 "$strata_url/health" >/dev/null
         kitty --detach --hold --title Strata --directory "$strata_dir" \
-                        "$strata_dir/setup.sh"
+                        "$strata_dir/run.sh"
     end
     
     if not curl -s --max-time 2 "$comfy_url/system_stats" >/dev/null
