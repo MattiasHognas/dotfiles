@@ -73,5 +73,17 @@
   {
     "path": "dotfiles/wallpaper",
     "source": "assets/wallpaper"
+  },
+  {
+    "path": "fish/functions/ai-start.fish"
+  },
+  {
+    "path": "fish/functions/basalt-start.fish"
+  },
+  {
+    "path": "fish/functions/basalt-claude.fish"
+  },
+  {
+    "path": "fish/functions/claude.fish"
   }
 ]
